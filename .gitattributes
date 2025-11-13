@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+
+# Mark generated files as binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pth binary
