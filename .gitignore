@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Data files (don't commit large datasets)
+data/*.pkl
+data/*.npy
+data/MNIST/
+
+# Model checkpoints
+*.pth
+*.pt
+results/checkpoints/
+
+# Results (commit figures but not large metric files)
+results/metrics/*.npy
+results/metrics/*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
